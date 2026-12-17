@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نویس‌یار | لیست انتظار نویسنده هوش مصنوعی فارسی</title>
+  <meta name="description" content="دستیار نوشتن هوش مصنوعی فارسی — به لیست انتظار بپیوندید.">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#fff;--text:#111;--muted:#666;--border:#e5e5e5;--accent:#000;--card:#fafafa}
+    [data-theme="dark"]{--bg:#0a0a0a;--text:#f5f5f5;--muted:#aaa;--border:#222;--accent:#fff;--card:#111}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'Vazirmatn',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    .container{max-width:800px;margin:0 auto;padding:0 20px}
+    header{border-bottom:1px solid var(--border);padding:20px 0;position:sticky;top:0;background:var(--bg);z-index:100}
+    nav{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:700}.theme-toggle{background:none;border:1px solid var(--border);padding:6px 12px;cursor:pointer;border-radius:4px;color:var(--text)}
+    .hero{padding:120px 0;text-align:center}.hero h1{font-size:3rem;margin-bottom:16px}.hero p{color:var(--muted);max-width:600px;margin:0 auto 32px}
+    .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:14px 32px;text-decoration:none;border-radius:4px;font-weight:500}
+    section{padding:60px 0;border-top:1px solid var(--border);text-align:center}
+    footer{border-top:1px solid var(--border);padding:40px 0;text-align:center;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header><div class="container"><nav><div class="logo">نویس‌یار</div><button class="theme-toggle" onclick="toggleTheme()">تیره/روشن</button></nav></div></header>
+  <section class="hero"><div class="container"><h1>نویسنده هوش مصنوعی<br>فارسی</h1><p>محتوا، ایمیل، پست شبکه اجتماعی و متون تبلیغاتی — با کیفیت بالا و لحن فارسی.</p><a href="#waitlist" class="btn">بپیوندید به لیست انتظار</a></div></section>
+  <section id="waitlist"><div class="container"><h2>اولین کسانی باشید</h2><p>ایمیل خود را بفرستید تا به محض آماده شدن خبر شوید.</p><br><a href="mailto:waitlist@nevisyar.example?subject=لیست انتظار نویس‌یار" class="btn">ارسال ایمیل</a></div></section>
+  <footer><div class="container">نویس‌یار © 1405 — به زودی</div></footer>
+  <script>function toggleTheme(){const h=document.documentElement;const c=h.getAttribute('data-theme')||'light';const n=c==='light'?'dark':'light';h.setAttribute('data-theme',n);localStorage.setItem('theme',n)}const s=localStorage.getItem('theme');if(s)document.documentElement.setAttribute('data-theme',s);</script>
+</body>
+</html>
